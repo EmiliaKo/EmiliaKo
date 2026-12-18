@@ -1,4 +1,4 @@
-# [Emilia Kozłowska]([https://www.linkedin.com/in/mattia-cinelli-b8a06879/](https://www.linkedin.com/in/ej-kozłowska/)
+# [Emilia Kozłowska]([[https://www.linkedin.com/in/mattia-cinelli-b8a06879/](https://www.linkedin.com/in/ej-kozłowska/)](https://www.linkedin.com/in/ej-kozłowska/)
 
 I am a Data Scientist, with experience in machine learning, computer science, statistics, mathematics, deep learning, data visualization, and communication in different STEM disciplines.
 
