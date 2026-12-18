@@ -1,4 +1,4 @@
-# [Emilia Kozłowska](https://www.linkedin.com/in/ej-kozłowska/)](https://www.linkedin.com/in/ej-kozłowska/)
+# [Emilia Kozłowska](https://www.linkedin.com/in/ej-kozłowska/)
 
 I am a Data Scientist, with experience in machine learning, computer science, statistics, mathematics, deep learning, data visualization, and communication in different STEM disciplines.
 
@@ -12,9 +12,9 @@ Motivated and interested in challenging and stimulating new goals.
 
 ## Table of contents
 - [Curriculum Vitae](#curriculum-vitae)
-- [Articles](#articles)
+- [Features Articles](#articles)
 - [Latest Projects](#latest-projects)
-- [Mattia's GitHub stats](#Mattia's-GitHub-stats)
+
 
 # Curriculum Vitae
 
